@@ -17,6 +17,7 @@
 - [Kling AI](https://klingai.com) - High-fidelity image-to-video with strong motion consistency.
 - [Stable Video Diffusion](https://stability.ai) - Open-source image-to-video model from Stability AI.
 - [Pika](https://pika.art) - Creative video generation with text and image inputs.
+- [GenPlenty](https://genplenty.com/) - Animate an uploaded photo or a generated still by describing the motion in a prompt.
 
 ## Text-to-Video Tools
 
